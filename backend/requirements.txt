@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+yfinance
+motor
+pandas
+ta
+python-dotenv
+pydantic
